@@ -13,12 +13,17 @@ build/
 *.local
 
 # Environment files
+# 排除所有 .env 文件
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 .env.production
+
+# 但允许提交前端和后端的默认 .env 文件（仅包含开发配置）
+!frontend/.env
+!backend/.env
 
 # ===== Python / Backend =====
 __pycache__/
@@ -125,7 +130,7 @@ temp/
 *.cache
 
 # ===== Security / Sensitive =====
-.env
+# .env 规则已在上面的 Environment files 部分定义
 *.pem
 *.key
 *.cert
